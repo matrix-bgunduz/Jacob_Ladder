@@ -21,11 +21,11 @@
         </material>
       </visual>
       <collision name="aruco_collision">
+        <pose>0 0 -0.00105 0 0 0</pose>
         <geometry>
-          <plane>
-            <normal>0 0 1</normal>
-            <size>0.15 0.15</size>
-          </plane>
+          <box>
+            <size>0.15 0.15 0.001</size>
+          </box>
         </geometry>
       </collision>
     </link>

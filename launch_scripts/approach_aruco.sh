@@ -1,7 +1,7 @@
 #!/bin/bash
 
-container_name="capstone_drone"
-user="user"
+container_name="jacob_ladder"
+user="$(id -u):$(id -g)"
 # Paths used inside the container. The `docker run` in the README mounts the
 # workspace at the same path it has on the host, so the host-resolved values are
 # the defaults; set JL_DOCKER_WS_DIR / JL_DOCKER_PX4_DIR if you mount elsewhere.
